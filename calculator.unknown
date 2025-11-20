@@ -1,0 +1,19 @@
+x=int(input("input first number:"))
+y=int(input("enter second number:"))
+operation=(input("choose your operation:(+,-,*,/,//,%"))
+if operation=='+':
+    result=x+y
+elif operation=='-':
+    result=x-y
+elif operation=='*':
+    result=x*y
+elif operation=='/':
+    result=x/y
+elif operation=='//':
+    result=x//y   
+elif operation=='%':
+    result=x/y*100 
+else:
+    print("not valid input")
+    
+print("the result of your operation is",result)                    
